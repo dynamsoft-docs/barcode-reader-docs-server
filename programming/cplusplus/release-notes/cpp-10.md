@@ -282,7 +282,7 @@ The following submodules are included in this SDK release along with their respe
 - Added the following error codes:
   - `EC_FILE_ALREADY_EXISTS`
   - `EC_CREATE_FILE_FAILED`
-  - `EC_IMGAE_DATA_INVALID`
+  - `EC_IMAGE_DATA_INVALID`
 
 ### Improved
 

@@ -44,7 +44,7 @@ needGenerateH3Content: false
 
 ### Fixed
 
-- Refined descriptions for `EC_LICENSE_WARNING` and `EC_LICENSE_CACHE_USED` to improve diagnostic clarity.
+- Refined descriptions for `EC_LICENSE_WARNING` to improve diagnostic clarity.
 - Fixed a crash in `capture()` when input byte data cannot be parsed.
 - Fixed an angle calculation issue during postal code processing.
 
