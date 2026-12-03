@@ -69,7 +69,7 @@ Add the following code inside the `__main__` method to initialize the license fo
 
 ```python
 errorCode, errorMsg = LicenseManager.init_license("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9")
-if errorCode != EnumErrorCode.EC_OK and errorCode != EnumErrorCode.EC_LICENSE_CACHE_USED:
+if errorCode != EnumErrorCode.EC_OK and errorCode != EnumErrorCode.EC_LICENSE_WARNING:
     print("License initialization failed: ErrorCode:", errorCode, ", ErrorString:", errorMsg)
 else:
     # codes from following steps
